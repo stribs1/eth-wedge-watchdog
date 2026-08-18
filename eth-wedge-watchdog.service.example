@@ -1,0 +1,7 @@
+# Place at: /etc/systemd/system/eth-wedge-watchdog.service
+[Unit]
+# Description mentions this test system's NIC/model — replace with yours
+Description=Reboot if enp0s31f6 (I219-LM) is wedged at non-gigabit speed
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/check-eth-wedge.sh
